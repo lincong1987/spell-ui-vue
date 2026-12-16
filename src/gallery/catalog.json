@@ -1,0 +1,760 @@
+{
+  "license": "MIT",
+  "categories": [
+    {
+      "key": "display",
+      "label": "Display",
+      "count": 10
+    },
+    {
+      "key": "animation",
+      "label": "Text Animations",
+      "count": 10
+    },
+    {
+      "key": "button",
+      "label": "Buttons",
+      "count": 4
+    },
+    {
+      "key": "input",
+      "label": "Inputs",
+      "count": 4
+    },
+    {
+      "key": "feedback",
+      "label": "Feedback",
+      "count": 2
+    },
+    {
+      "key": "background",
+      "label": "Backgrounds",
+      "count": 2
+    },
+    {
+      "key": "interactive",
+      "label": "Interactive",
+      "count": 1
+    }
+  ],
+  "components": [
+    {
+      "name": "chart",
+      "title": "Chart",
+      "description": "Interactive line chart with a cursor-tracked tooltip card, snap-to-point hover, and built-in X-axis labels.",
+      "category": "display",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": "p-6 md:p-10"
+        },
+        {
+          "title": "Reveal effect",
+          "file": "demo-reveal",
+          "className": "p-6 md:p-10"
+        },
+        {
+          "title": "Custom tooltip format",
+          "file": "demo-custom",
+          "className": "p-6 md:p-10"
+        },
+        {
+          "title": "Custom color",
+          "file": "demo-color",
+          "className": "p-6 md:p-10"
+        },
+        {
+          "title": "Without animation",
+          "file": "demo-static",
+          "className": "p-6 md:p-10"
+        }
+      ]
+    },
+    {
+      "name": "blur-reveal",
+      "title": "Blur Reveal",
+      "description": "Animated text reveal with blur effect.",
+      "category": "animation",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Speed",
+          "file": "demo-speed",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "perspective-book",
+      "title": "Perspective Book",
+      "description": "A 3D book component with hover animation and customizable appearance.",
+      "category": "display",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Textured",
+          "file": "demo-textured",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "title": "Badge",
+      "description": "A badge component with multiple color variants and sizes.",
+      "category": "display",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-colors",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "color-selector",
+      "title": "Color Selector",
+      "description": "Interactive color picker component.",
+      "category": "input",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        },
+        {
+          "title": "Callback",
+          "file": "demo-callback",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "special-text",
+      "title": "Special Text",
+      "description": "Animated text with scramble effect.",
+      "category": "animation",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Speed",
+          "file": "demo-speed",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "shimmer-text",
+      "title": "Shimmer Text",
+      "description": "Text with animated shimmer highlight effect.",
+      "category": "animation",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-colors",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "highlighted-text",
+      "title": "Highlighted Text",
+      "description": "Text with sliding background highlight animation using mix-blend-mode.",
+      "category": "animation",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Direction",
+          "file": "demo-direction",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "rich-button",
+      "title": "Rich Button",
+      "description": "A button component with rich styling and color variants.",
+      "category": "button",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-colored",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "title": "Keyboard Shortcuts",
+      "description": "Display keyboard shortcuts with proper key symbols.",
+      "category": "display",
+      "dependencies": [
+        "react-hotkeys-hook"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Key Symbols",
+          "file": "demo-symbols",
+          "className": ""
+        },
+        {
+          "title": "Custom Display with Keyboard Listener",
+          "file": "demo-custom",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "label-input",
+      "title": "Label Input",
+      "description": "Input field with floating label and password visibility toggle.",
+      "category": "input",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Password Input",
+          "file": "demo-password",
+          "className": ""
+        },
+        {
+          "title": "Ring Color",
+          "file": "demo-colors",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "title": "Spinner",
+      "description": "A loading spinner component with customizable size and color.",
+      "category": "feedback",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-colors",
+          "className": ""
+        },
+        {
+          "title": "Speed",
+          "file": "demo-speeds",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "bars-spinner",
+      "title": "Bars Spinner",
+      "description": "A loading spinner with rotating bars animation.",
+      "category": "feedback",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "flow-button",
+      "title": "Flow Button",
+      "description": "A button with animated flowing dashed border on hover.",
+      "category": "button",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-colors",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "slide-up-text",
+      "title": "Slide Up Text",
+      "description": "Text animation that slides up from bottom with stagger effect.",
+      "category": "animation",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Split By",
+          "file": "demo-split",
+          "className": ""
+        },
+        {
+          "title": "From",
+          "file": "demo-stagger",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "title": "Copy Button",
+      "description": "A copy-to-clipboard button with blur transition effect.",
+      "category": "button",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-custom",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "text-marquee",
+      "title": "Text Marquee",
+      "description": "Animated text marquee component with vertical scrolling.",
+      "category": "animation",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Speed",
+          "file": "demo-speed",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "words-stagger",
+      "title": "Words Stagger",
+      "description": "Word-by-word text animation with blur, transform, and opacity effects.",
+      "category": "animation",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Speed",
+          "file": "demo-speed",
+          "className": ""
+        },
+        {
+          "title": "Stagger",
+          "file": "demo-stagger",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "tilt-card",
+      "title": "Tilt Card",
+      "description": "Interactive 3D tilt card with perspective hover effect and spotlight.",
+      "category": "interactive",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "marquee",
+      "title": "Marquee",
+      "description": "Infinite scrolling marquee component with customizable speed and direction.",
+      "category": "display",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Pause on Hover",
+          "file": "demo-pause",
+          "className": ""
+        },
+        {
+          "title": "Vertical Scroll",
+          "file": "demo-vertical",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "signature",
+      "title": "Signature",
+      "description": "Animated signature component with handwriting effect using custom fonts.",
+      "category": "animation",
+      "dependencies": [
+        "motion",
+        "opentype.js",
+        "@types/opentype.js"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-contrast",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "randomized-text",
+      "title": "Randomized Text",
+      "description": "Text component with randomized character reveal animation.",
+      "category": "animation",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Split By",
+          "file": "demo-split",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "pop-button",
+      "title": "Pop Button",
+      "description": "A playful 3D-style button with push-down animation effect.",
+      "category": "button",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Color",
+          "file": "demo-variant",
+          "className": ""
+        },
+        {
+          "title": "Size",
+          "file": "demo-sizes",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "tweet",
+      "title": "Tweet",
+      "description": "Embed Twitter/X posts with custom styling.",
+      "category": "display",
+      "dependencies": [
+        "react-tweet",
+        "@icons-pack/react-simple-icons"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "spotify-card",
+      "title": "Spotify Card",
+      "description": "Display Spotify tracks with album art and blurred background.",
+      "category": "display",
+      "dependencies": [
+        "@icons-pack/react-simple-icons",
+        "spotify-url-info"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Multiple Songs w/ Carousel",
+          "file": "demo-carousel",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "light-rays",
+      "title": "Light Rays",
+      "description": "Animated light rays effect using WebGL shaders.",
+      "category": "background",
+      "dependencies": [
+        "three"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": "p-0"
+        },
+        {
+          "title": "Multi Color",
+          "file": "demo-multi",
+          "className": "p-0"
+        }
+      ]
+    },
+    {
+      "name": "animated-gradient",
+      "title": "Animated Gradient",
+      "description": "Animated gradient background with presets and customizable swirl effects using WebGL.",
+      "category": "background",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": "p-0"
+        },
+        {
+          "title": "Presets",
+          "file": "demo-presets",
+          "className": "p-0"
+        }
+      ]
+    },
+    {
+      "name": "animated-checkbox",
+      "title": "Animated Checkbox",
+      "description": "Animated checkbox with spring transitions and strike-through text effect.",
+      "category": "input",
+      "dependencies": [
+        "motion"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "exploding-input",
+      "title": "Exploding Input",
+      "description": "Input component that spawns particle effects when typing.",
+      "category": "input",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": "overflow-visible"
+        }
+      ]
+    },
+    {
+      "name": "gradient-wave-text",
+      "title": "Gradient Wave Text",
+      "description": "Apple-style animated gradient text with wave effect.",
+      "category": "animation",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "logos-carousel",
+      "title": "Logos Carousel",
+      "description": "Animated carousel component that cycles through sets of logos with staggered animations.",
+      "category": "display",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Logo Count",
+          "file": "demo-count",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "qr-code",
+      "title": "QR Code",
+      "description": "QR code generator with rounded finder patterns and dot-style data modules.",
+      "category": "display",
+      "dependencies": [
+        "qrcode"
+      ],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Colors",
+          "file": "demo-variants",
+          "className": ""
+        }
+      ]
+    },
+    {
+      "name": "fallback-avatar",
+      "title": "Fallback Avatar",
+      "description": "A unique gradient avatar generated from a name string.",
+      "category": "display",
+      "dependencies": [],
+      "examples": [
+        {
+          "title": "Basic",
+          "file": "demo",
+          "className": ""
+        },
+        {
+          "title": "Sizes",
+          "file": "demo-sizes",
+          "className": ""
+        }
+      ]
+    }
+  ]
+}
