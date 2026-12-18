@@ -6,8 +6,8 @@ import {
   type PropType,
 } from "vue";
 import { motion, type Transition } from "motion-v";
-import { cn } from "@/lib/utils";
-import { slotText } from "@/lib/slots";
+import { cn } from "../../lib/utils";
+import { slotText } from "../../lib/slots";
 
 interface WordObject {
   characters: string[];

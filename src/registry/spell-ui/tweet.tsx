@@ -6,13 +6,13 @@ import {
   type PropType,
 } from "vue";
 import { Check, Link2 } from "@lucide/vue";
-import { cn } from "@/lib/utils";
-import { SiX } from "@/components/brand-icons";
+import { cn } from "../../lib/utils";
+import { SiX } from "../../components/brand-icons";
 import {
   enrichTweet,
   useTweet,
   type EnrichedTweet,
-} from "@/lib/tweet";
+} from "../../lib/tweet";
 
 function VerifiedBadge({ className }: { className?: string }) {
   return (

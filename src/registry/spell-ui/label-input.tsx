@@ -1,5 +1,5 @@
 import { defineComponent, ref, type PropType } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 import { EyeIcon, EyeOffIcon } from "@lucide/vue";
 
 type RingColor =

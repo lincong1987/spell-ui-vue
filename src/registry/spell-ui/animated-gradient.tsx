@@ -8,7 +8,6 @@ import {
   type CSSProperties,
   type PropType,
 } from "vue";
-import { isDark } from "@/lib/theme";
 type PatternShape = "Checks" | "Stripes" | "Edge";
 
 const PatternShapes: Record<PatternShape, number> = {
@@ -354,11 +353,26 @@ const AnimatedGradient = defineComponent({
     const canvasRef = ref<HTMLCanvasElement | null>(null);
     const containerRef = ref<HTMLDivElement | null>(null);
     const isMounted = ref(false);
+    const isDark = ref(false);
+    let themeObserver: MutationObserver | null = null;
+
     onMounted(() => {
       isMounted.value = true;
+      const root = document.documentElement;
+      const syncTheme = () => {
+        isDark.value = root.classList.contains("dark");
+      };
+      syncTheme();
+      themeObserver = new MutationObserver(syncTheme);
+      themeObserver.observe(root, {
+        attributes: true,
+        attributeFilter: ["class"],
+      });
     });
     onBeforeUnmount(() => {
       isMounted.value = false;
+      themeObserver?.disconnect();
+      themeObserver = null;
     });
 
     const params = computed((): PresetParams => {

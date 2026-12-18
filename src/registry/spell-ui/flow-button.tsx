@@ -6,7 +6,7 @@ import {
   type PropType,
 } from "vue";
 import { Primitive } from "reka-ui";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type SizeVariant = "sm" | "default" | "lg";
 

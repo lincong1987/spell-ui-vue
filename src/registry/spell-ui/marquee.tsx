@@ -1,6 +1,6 @@
 import { defineComponent, ref, type PropType } from "vue";
-import { cn } from "@/lib/utils";
-import { slotItems } from "@/lib/slots";
+import { cn } from "../../lib/utils";
+import { slotItems } from "../../lib/slots";
 
 export interface MarqueeProps {
   duration?: number;

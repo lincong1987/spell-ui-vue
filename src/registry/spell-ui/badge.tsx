@@ -1,7 +1,7 @@
 import { defineComponent, h, type PropType } from "vue";
 import { Primitive } from "reka-ui";
 import { cva, type VariantProps } from "class-variance-authority";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 const badgeVariants = cva(
   "rounded-sm font-medium text-xs leading-none inline-flex items-center justify-center",

@@ -3,12 +3,12 @@ import {
   onBeforeUnmount,
   ref,
   watch,
+  type PropType,
 } from "vue";
-import { cn } from "@/lib/utils";
-import { asset } from "@/lib/asset";
-import { SiSpotify } from "@/components/brand-icons";
+import { cn } from "../../lib/utils";
+import { SiSpotify } from "../../components/brand-icons";
 
-interface SpotifyData {
+export interface SpotifyTrack {
   title: string;
   artist: string;
   image: string;
@@ -16,9 +16,19 @@ interface SpotifyData {
   audio?: string;
 }
 
+export interface SpotifyQuery {
+  url: string;
+  trackId: string | null;
+}
+
+export type SpotifyFetcher = (query: SpotifyQuery) => Promise<SpotifyTrack>;
+
 export interface SpotifyCardProps {
   url: string;
   className?: string;
+  apiBase?: string;
+  fetcher?: SpotifyFetcher;
+  resolveImage?: (src: string) => string;
 }
 
 function SpotifyCardSkeleton({ className }: { className?: string }) {
@@ -60,15 +70,17 @@ function trackIdOf(url: string): string | null {
   return match ? match[1] : null;
 }
 
-function endpointFor(url: string): string {
+function endpointFor(apiBase: string, url: string): string {
+  const root = apiBase.replace(/\/+$/, "");
   const id = trackIdOf(url);
-  if (id) return asset(`api/spotify/${id}.json`);
-  return `${asset("api/spotify")}?url=${encodeURIComponent(url)}`;
+  if (id) return `${root}/${id}.json`;
+  return `${root}?url=${encodeURIComponent(url)}`;
 }
 
-function resolveImage(src: string): string {
-  if (/^(?:https?:)?\/\//.test(src) || src.startsWith("data:")) return src;
-  return asset(src);
+async function fetchTrack(endpoint: string): Promise<SpotifyTrack> {
+  const response = await fetch(endpoint);
+  if (!response.ok) throw new Error("Failed to fetch");
+  return (await response.json()) as SpotifyTrack;
 }
 
 export const SpotifyCard = defineComponent({
@@ -77,9 +89,18 @@ export const SpotifyCard = defineComponent({
   props: {
     url: { type: String, required: true },
     className: { type: String, default: undefined },
+    apiBase: { type: String, default: "/api/spotify" },
+    fetcher: {
+      type: Function as PropType<SpotifyFetcher>,
+      default: undefined,
+    },
+    resolveImage: {
+      type: Function as PropType<(src: string) => string>,
+      default: undefined,
+    },
   },
   setup(props, { attrs }) {
-    const data = ref<SpotifyData | null>(null);
+    const data = ref<SpotifyTrack | null>(null);
     const isLoading = ref(true);
     const error = ref(false);
     const isPlaying = ref(false);
@@ -87,15 +108,15 @@ export const SpotifyCard = defineComponent({
     let requestToken = 0;
 
     watch(
-      () => props.url,
-      async (url) => {
+      () => [props.url, props.apiBase, props.fetcher] as const,
+      async ([url]) => {
         const token = ++requestToken;
         try {
           isLoading.value = true;
           error.value = false;
-          const response = await fetch(endpointFor(url));
-          if (!response.ok) throw new Error("Failed to fetch");
-          const spotifyData = (await response.json()) as SpotifyData;
+          const spotifyData = props.fetcher
+            ? await props.fetcher({ url, trackId: trackIdOf(url) })
+            : await fetchTrack(endpointFor(props.apiBase, url));
           if (token !== requestToken) return;
           data.value = spotifyData;
         } catch {
@@ -180,7 +201,7 @@ export const SpotifyCard = defineComponent({
         );
       }
       const d = data.value;
-      const cover = resolveImage(d.image);
+      const cover = props.resolveImage ? props.resolveImage(d.image) : d.image;
       return (
         <div
           class={cn(

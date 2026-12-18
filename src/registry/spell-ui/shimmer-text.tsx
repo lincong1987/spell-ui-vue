@@ -1,6 +1,6 @@
 import { defineComponent, type CSSProperties, type PropType } from "vue";
 import { motion } from "motion-v";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type Variant =
   | "default"

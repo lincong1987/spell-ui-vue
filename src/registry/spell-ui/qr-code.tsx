@@ -1,6 +1,6 @@
 import { computed, defineComponent, type PropType } from "vue";
 import QRCodeLib from "qrcode";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 export interface QRCodeProps {
   value: string;

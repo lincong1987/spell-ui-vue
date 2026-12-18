@@ -7,7 +7,7 @@ import {
   render,
   type PropType,
 } from "vue";
-import { slotItems } from "@/lib/slots";
+import { slotItems } from "../../lib/slots";
 import type { CSSProperties, VNode } from "vue";
 
 type ReactNode = VNode;

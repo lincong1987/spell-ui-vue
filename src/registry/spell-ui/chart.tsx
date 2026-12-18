@@ -8,7 +8,7 @@ import {
   type CSSProperties,
   type PropType,
 } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 const VIEWBOX_W = 640;
 const VIEWBOX_H = 220;

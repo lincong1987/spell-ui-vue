@@ -6,7 +6,7 @@ import {
   watch,
 } from "vue";
 import { useInView } from "motion-v";
-import { slotText } from "@/lib/slots";
+import { slotText } from "../../lib/slots";
 
 export interface SpecialTextProps {
   speed?: number;

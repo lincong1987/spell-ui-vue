@@ -5,7 +5,7 @@ import {
   type PropType,
 } from "vue";
 import { CheckIcon, CopyIcon } from "@lucide/vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type SizeVariant = "sm" | "default" | "lg";
 

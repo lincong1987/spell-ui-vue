@@ -5,7 +5,7 @@ import {
   type PropType,
   type VNode,
 } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type SizeVariant = "sm" | "default" | "md" | "lg";
 type SpeedVariant = "slow" | "normal" | "fast";

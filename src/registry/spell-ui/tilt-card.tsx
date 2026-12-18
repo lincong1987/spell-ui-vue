@@ -4,7 +4,7 @@ import {
   type CSSProperties,
   type PropType,
 } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 export interface TiltCardProps {
   /** Maximum tilt angle in degrees */

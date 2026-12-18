@@ -1,5 +1,5 @@
 import { defineComponent, type CSSProperties } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 export interface BarsSpinnerProps {
   size?: number;

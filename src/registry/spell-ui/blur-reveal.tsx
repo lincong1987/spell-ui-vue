@@ -4,7 +4,7 @@ import {
   type PropType,
 } from "vue";
 import { AnimatePresence, motion } from "motion-v";
-import { slotText } from "@/lib/slots";
+import { slotText } from "../../lib/slots";
 
 export interface BlurRevealProps {
   className?: string;

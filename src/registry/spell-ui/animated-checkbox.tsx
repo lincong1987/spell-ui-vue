@@ -1,6 +1,6 @@
 import { defineComponent, ref, type PropType } from "vue";
 import { motion } from "motion-v";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type SpringTransition = {
   type: "spring";

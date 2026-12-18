@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "outDir": "./dist-lib",
+    "rootDir": "./src",
+    "allowImportingTsExtensions": false,
+    "types": ["vite/client"],
+    "paths": {}
+  },
+  "include": [
+    "src/index.ts",
+    "src/registry/spell-ui/**/*.ts",
+    "src/registry/spell-ui/**/*.tsx",
+    "src/lib/utils.ts",
+    "src/lib/slots.ts",
+    "src/lib/tweet.ts",
+    "src/components/brand-icons.tsx"
+  ]
+}

@@ -9,7 +9,7 @@ import {
   type VNode,
 } from "vue";
 import { Primitive } from "reka-ui";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type Color =
   | "default"

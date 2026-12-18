@@ -1,6 +1,6 @@
 import { defineComponent, type PropType } from "vue";
 import { motion } from "motion-v";
-import { slotText } from "@/lib/slots";
+import { slotText } from "../../lib/slots";
 
 type SplitType = "words" | "chars";
 

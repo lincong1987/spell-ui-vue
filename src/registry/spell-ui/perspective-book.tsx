@@ -1,5 +1,5 @@
 import { defineComponent, type PropType } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 import { BOOK_TEXTURE } from "./perspective-book-texture";
 
 const sizeMap = {

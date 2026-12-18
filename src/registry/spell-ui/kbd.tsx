@@ -6,7 +6,7 @@ import {
   watch,
   type PropType,
 } from "vue";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 type KeyItem = string | { display: string; key: string };
 

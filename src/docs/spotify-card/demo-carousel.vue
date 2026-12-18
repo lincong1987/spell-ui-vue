@@ -6,6 +6,11 @@ import {
   CarouselContent,
   CarouselItem,
 } from "@/components/ui/carousel";
+import { asset } from "@/lib/asset";
+
+const apiBase = asset("api/spotify");
+const resolveImage = (src: string) =>
+  /^(https?:)?\/\//.test(src) || src.startsWith("data:") ? src : asset(src);
 
 const tracks = [
   "https://open.spotify.com/track/2OZVskV28xxJjjhQqKTLSg",
@@ -21,7 +26,11 @@ const tracks = [
   >
     <CarouselContent>
       <CarouselItem v-for="url in tracks" :key="url">
-        <SpotifyCard :url="url" />
+        <SpotifyCard
+          :url="url"
+          :api-base="apiBase"
+          :resolve-image="resolveImage"
+        />
       </CarouselItem>
     </CarouselContent>
   </Carousel>

@@ -7,8 +7,13 @@ import {
   type PropType,
 } from "vue";
 import { motion } from "motion-v";
-import { parse as parseFont } from "opentype.js";
-import { asset } from "@/lib/asset";
+import opentype from "opentype.js";
+
+const parseFont = opentype.parse;
+const SIGNATURE_FONT_URL = new URL(
+  "./assets/LastoriaBoldRegular.otf",
+  import.meta.url,
+).href;
 
 type SignatureGlyph = {
   advanceWidth?: number;
@@ -86,7 +91,7 @@ async function buildSignaturePaths({
   baseline: number;
   horizontalPadding: number;
 }): Promise<{ paths: string[]; width: number }> {
-  const font = await loadFontFromPaths([asset("LastoriaBoldRegular.otf")]);
+  const font = await loadFontFromPaths([SIGNATURE_FONT_URL]);
   let x = horizontalPadding;
   const nextPaths: string[] = [];
   for (const char of text) {
